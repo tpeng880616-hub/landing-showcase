@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Masonry - Landing Page</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, sans-serif; background: #f0f0f0; }
+    header { padding: 32px; text-align: center; background: #fff; }
+    .logo { font-size: 1.5rem; font-weight: 700; }
+    .masonry { column-count: 3; column-gap: 16px; padding: 16px; }
+    .item { break-inside: avoid; margin-bottom: 16px; background: #fff; border-radius: 8px; overflow: hidden; }
+    .item img { width: 100%; display: block; }
+    .item-content { padding: 16px; }
+    @media (max-width: 900px) { .masonry { column-count: 2; } }
+    @media (max-width: 600px) { .masonry { column-count: 1; } }
+  </style>
+</head>
+<body>
+  <header><div class="logo">Pinterest Style</div></header>
+  <div class="masonry">
+    <div class="item" style="height: 200px; background: #ff6b6b;"><div class="item-content"><h3>Red Design</h3></div></div>
+    <div class="item" style="height: 300px; background: #4ecdc4;"><div class="item-content"><h3>Teal Art</h3></div></div>
+    <div class="item" style="height: 250px; background: #ffe66d;"><div class="item-content"><h3>Yellow Mood</h3></div></div>
+    <div class="item" style="height: 350px; background: #a29bfe;"><div class="item-content"><h3>Purple Vibes</h3></div></div>
+    <div class="item" style="height: 280px; background: #fd79a8;"><div class="item-content"><h3>Pink Dreams</h3></div></div>
+    <div class="item" style="height: 220px; background: #00b894;"><div class="item-content"><h3>Green Life</h3></div></div>
+  </div>
+</body>
+</html>

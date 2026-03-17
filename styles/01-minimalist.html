@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minimalist - Landing Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #fafafa;
+      color: #1a1a1a;
+      line-height: 1.6;
+    }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+    
+    /* Header */
+    header {
+      padding: 32px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo { font-size: 1.5rem; font-weight: 600; letter-spacing: -0.5px; }
+    nav a {
+      color: #666;
+      text-decoration: none;
+      margin-left: 32px;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+    nav a:hover { color: #1a1a1a; }
+    
+    /* Hero */
+    .hero {
+      padding: 120px 0 80px;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 4rem;
+      font-weight: 600;
+      letter-spacing: -2px;
+      line-height: 1.1;
+      margin-bottom: 24px;
+    }
+    .hero p {
+      font-size: 1.25rem;
+      color: #666;
+      max-width: 540px;
+      margin: 0 auto 40px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 16px 32px;
+      background: #1a1a1a;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 500;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.1);
+    }
+    
+    /* Features */
+    .features {
+      padding: 80px 0;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px;
+    }
+    .feature h3 { font-size: 1.25rem; margin-bottom: 12px; }
+    .feature p { color: #666; font-size: 0.95rem; }
+    
+    /* Footer */
+    footer {
+      padding: 40px 0;
+      border-top: 1px solid #eee;
+      text-align: center;
+      color: #999;
+      font-size: 0.9rem;
+    }
+    
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2.5rem; }
+      .features { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">Minimal.</div>
+      <nav>
+        <a href="#">Work</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+      </nav>
+    </header>
+    
+    <section class="hero">
+      <h1>Less is more.<br>Design that speaks.</h1>
+      <p>We create digital experiences that let your content shine. Clean, focused, intentional.</p>
+      <a href="#" class="btn">Get Started</a>
+    </section>
+    
+    <section class="features">
+      <div class="feature">
+        <h3>Purposeful</h3>
+        <p>Every element serves a purpose. No clutter, no noise—just your message.</p>
+      </div>
+      <div class="feature">
+        <h3>Timeless</h3>
+        <p>Great design transcends trends. We build for longevity.</p>
+      </div>
+      <div class="feature">
+        <h3>Human</h3>
+        <p>Technology that feels natural. Designed for real people.</p>
+      </div>
+    </section>
+    
+    <footer>
+      <p>© 2024 Minimal Studio. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Split Screen - Landing Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Montserrat', sans-serif; }
+    .split { display: grid; grid-template-columns: 1fr 1fr; min-height: 100vh; }
+    .left { background: #ff6b6b; display: flex; flex-direction: column; justify-content: center; padding: 80px; color: #fff; }
+    .right { background: #2d3436; display: flex; flex-direction: column; justify-content: center; padding: 80px; color: #fff; }
+    .left h1 { font-size: clamp(2rem, 5vw, 4rem); font-weight: 900; margin-bottom: 24px; }
+    .right h2 { font-size: 2rem; margin-bottom: 16px; }
+    .btn { display: inline-block; padding: 16px 32px; background: #fff; color: #ff6b6b; text-decoration: none; font-weight: 700; margin-top: 24px; }
+    .btn-dark { background: #ff6b6b; color: #fff; }
+    @media (max-width: 768px) { .split { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="split">
+    <div class="left">
+      <h1>CREATE</h1>
+      <p>Unleash your creativity with our powerful design tools.</p>
+      <a href="#" class="btn">Start Creating</a>
+    </div>
+    <div class="right">
+      <h2>Connect</h2>
+      <p>Join a community of millions of creators worldwide.</p>
+      <a href="#" class="btn btn-dark">Join Now</a>
+    </div>
+  </div>
+</body>
+</html>

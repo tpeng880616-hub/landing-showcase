@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glassmorphism - Landing Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    }
+    
+    .bg-shapes {
+      position: fixed;
+      inset: 0;
+      overflow: hidden;
+      z-index: -1;
+    }
+    .shape {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(80px);
+      opacity: 0.6;
+    }
+    .shape-1 {
+      width: 400px;
+      height: 400px;
+      background: #ff6b6b;
+      top: -100px;
+      left: -100px;
+    }
+    .shape-2 {
+      width: 300px;
+      height: 300px;
+      background: #feca57;
+      bottom: -50px;
+      right: -50px;
+    }
+    .shape-3 {
+      width: 250px;
+      height: 250px;
+      background: #48dbfb;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+    
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+    
+    /* Glass Card */
+    .glass {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 24px;
+    }
+    
+    /* Header */
+    header {
+      padding: 24px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #fff;
+    }
+    nav a {
+      color: rgba(255,255,255,0.8);
+      text-decoration: none;
+      margin-left: 32px;
+      transition: color 0.2s;
+    }
+    nav a:hover { color: #fff; }
+    
+    /* Hero */
+    .hero {
+      padding: 80px 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+    .hero-content h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+    .hero-content p {
+      font-size: 1.1rem;
+      color: rgba(255,255,255,0.8);
+      margin-bottom: 32px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 14px 32px;
+      background: #fff;
+      color: #764ba2;
+      text-decoration: none;
+      border-radius: 50px;
+      font-weight: 600;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    }
+    
+    /* Glass Card Demo */
+    .hero-card {
+      padding: 40px;
+    }
+    .hero-card h2 {
+      color: #fff;
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+    }
+    .stat {
+      display: flex;
+      justify-content: space-between;
+      padding: 16px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    .stat:last-child { border: none; }
+    .stat-label { color: rgba(255,255,255,0.7); }
+    .stat-value { color: #fff; font-weight: 600; }
+    
+    /* Features */
+    .features {
+      padding: 60px 0;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .feature-card {
+      padding: 32px;
+    }
+    .feature-icon {
+      width: 56px;
+      height: 56px;
+      background: rgba(255,255,255,0.2);
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+    }
+    .feature h3 {
+      color: #fff;
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+    }
+    .feature p {
+      color: rgba(255,255,255,0.7);
+      font-size: 0.95rem;
+    }
+    
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; }
+      .features { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-shapes">
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+  </div>
+  
+  <div class="container">
+    <header>
+      <div class="logo">GlassUI</div>
+      <nav>
+        <a href="#">Features</a>
+        <a href="#">Pricing</a>
+        <a href="#">Contact</a>
+      </nav>
+    </header>
+    
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Translucent Design<br>for Modern Apps</h1>
+        <p>Create beautiful, frosted glass interfaces that captivate users with depth and elegance.</p>
+        <a href="#" class="btn">Get Started</a>
+      </div>
+      
+      <div class="hero-card glass">
+        <h2>Live Statistics</h2>
+        <div class="stat">
+          <span class="stat-label">Active Users</span>
+          <span class="stat-value">24,589</span>
+        </div>
+        <div class="stat">
+          <span class="stat-label">Revenue</span>
+          <span class="stat-value">$128,400</span>
+        </div>
+        <div class="stat">
+          <span class="stat-label">Growth</span>
+          <span class="stat-value">+34.2%</span>
+        </div>
+      </div>
+    </section>
+    
+    <section class="features">
+      <div class="feature-card glass">
+        <div class="feature-icon">✨</div>
+        <h3>Frost Effect</h3>
+        <p>Beautiful blur effects that create depth and hierarchy in your interface.</p>
+      </div>
+      <div class="feature-card glass">
+        <div class="feature-icon">🎨</div>
+        <h3>Customizable</h3>
+        <p>Tweak opacity, blur amount, and colors to match your brand perfectly.</p>
+      </div>
+      <div class="feature-card glass">
+        <div class="feature-icon">📱</div>
+        <h3>Responsive</h3>
+        <p>Works beautifully on all devices with smooth animations.</p>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

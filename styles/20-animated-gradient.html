@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Animated Gradient - Landing Page</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, sans-serif; min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+    .animated-bg { position: fixed; inset: 0; background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab); background-size: 400% 400%; animation: gradient 15s ease infinite; z-index: -1; }
+    @keyframes gradient { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+    .content { text-align: center; color: #fff; padding: 32px; }
+    .content h1 { font-size: clamp(2.5rem, 8vw, 5rem); margin-bottom: 24px; text-shadow: 0 4px 20px rgba(0,0,0,0.2); }
+    .content p { font-size: 1.25rem; margin-bottom: 32px; opacity: 0.95; }
+    .btn { display: inline-block; padding: 16px 40px; background: rgba(255,255,255,0.2); backdrop-filter: blur(10px); color: #fff; text-decoration: none; border-radius: 30px; font-weight: 600; border: 2px solid rgba(255,255,255,0.3); transition: all 0.3s; }
+    .btn:hover { background: rgba(255,255,255,0.3); }
+  </style>
+</head>
+<body>
+  <div class="animated-bg"></div>
+  <div class="content">
+    <h1>Fluid Colors</h1>
+    <p>Experience the beauty of motion in design</p>
+    <a href="#" class="btn">Get Started</a>
+  </div>
+</body>
+</html>

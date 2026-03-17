@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cyberpunk - Landing Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --neon-pink: #ff00ff;
+      --neon-cyan: #00ffff;
+      --neon-purple: #bf00ff;
+      --dark-bg: #0a0a0f;
+    }
+    body {
+      font-family: 'Rajdhani', sans-serif;
+      background: var(--dark-bg);
+      color: #fff;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+    
+    /* Animated Background */
+    .bg {
+      position: fixed;
+      inset: 0;
+      background: 
+        radial-gradient(ellipse at 20% 20%, rgba(191, 0, 255, 0.15) 0%, transparent 50%),
+        radial-gradient(ellipse at 80% 80%, rgba(0, 255, 255, 0.1) 0%, transparent 50%),
+        linear-gradient(180deg, #0a0a0f 0%, #1a0a2e 100%);
+      z-index: -1;
+    }
+    
+    .grid-overlay {
+      position: fixed;
+      inset: 0;
+      background-image: 
+        linear-gradient(rgba(255,0,255,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,255,255,0.03) 1px, transparent 1px);
+      background-size: 50px 50px;
+      z-index: -1;
+    }
+    
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+    
+    /* Header */
+    header {
+      padding: 24px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(255,0,255,0.2);
+    }
+    .logo {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 1.5rem;
+      font-weight: 900;
+      background: linear-gradient(90deg, var(--neon-cyan), var(--neon-pink));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 0 30px rgba(0,255,255,0.5);
+    }
+    nav a {
+      color: var(--neon-cyan);
+      text-decoration: none;
+      margin-left: 32px;
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      position: relative;
+    }
+    nav a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--neon-pink);
+      transition: width 0.3s;
+    }
+    nav a:hover::after { width: 100%; }
+    
+    /* Hero */
+    .hero {
+      padding: 120px 0;
+      text-align: center;
+      position: relative;
+    }
+    .hero h1 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: clamp(2.5rem, 8vw, 5rem);
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 4px;
+      margin-bottom: 24px;
+      text-shadow: 
+        0 0 10px var(--neon-cyan),
+        0 0 20px var(--neon-cyan),
+        0 0 40px var(--neon-cyan);
+      animation: flicker 3s infinite;
+    }
+    .hero h1 span {
+      background: linear-gradient(90deg, var(--neon-pink), var(--neon-purple));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      color: #aaa;
+      max-width: 600px;
+      margin: 0 auto 40px;
+      letter-spacing: 1px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 16px 40px;
+      background: transparent;
+      color: var(--neon-cyan);
+      border: 2px solid var(--neon-cyan);
+      text-decoration: none;
+      font-family: 'Orbitron', sans-serif;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      position: relative;
+      overflow: hidden;
+      transition: all 0.3s;
+    }
+    .btn::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: var(--neon-cyan);
+      transform: translateX(-100%);
+      transition: transform 0.3s;
+      z-index: -1;
+    }
+    .btn:hover {
+      color: #000;
+    }
+    .btn:hover::before {
+      transform: translateX(0);
+    }
+    
+    /* Glitch Effect */
+    .glitch {
+      position: relative;
+    }
+    
+    @keyframes flicker {
+      0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% { opacity: 1; }
+      20%, 24%, 55% { opacity: 0.8; }
+    }
+    
+    /* Features */
+    .features {
+      padding: 80px 0;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+    }
+    .feature {
+      background: rgba(255,0,255,0.05);
+      border: 1px solid rgba(255,0,255,0.2);
+      padding: 32px;
+      position: relative;
+      overflow: hidden;
+    }
+    .feature::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 4px;
+      height: 100%;
+      background: linear-gradient(180deg, var(--neon-cyan), var(--neon-pink));
+    }
+    .feature h3 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 1.2rem;
+      color: var(--neon-cyan);
+      margin-bottom: 12px;
+      text-transform: uppercase;
+    }
+    .feature p { color: #888; }
+    
+    @media (max-width: 768px) {
+      .features { grid-template-columns: 1fr; }
+      nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="grid-overlay"></div>
+  
+  <div class="container">
+    <header>
+      <div class="logo">NEON<span style="color:var(--neon-pink)">.IO</span></div>
+      <nav>
+        <a href="#">Protocol</a>
+        <a href="#">Neural</a>
+        <a href="#">Connect</a>
+      </nav>
+    </header>
+    
+    <section class="hero">
+      <h1>Welcome to the <span>Future</span></h1>
+      <p>Enter the neural network. Experience the next evolution of digital consciousness.</p>
+      <a href="#" class="btn">Initialize</a>
+    </section>
+    
+    <section class="features">
+      <div class="feature">
+        <h3>Neural Link</h3>
+        <p>Connect your mind to the grid. Seamless integration with existing neural protocols.</p>
+      </div>
+      <div class="feature">
+        <h3>Data Stream</h3>
+        <p>Process information at the speed of thought. Zero latency, maximum efficiency.</p>
+      </div>
+      <div class="feature">
+        <h3>System Core</h3>
+        <p>Built on decentralized architecture. Unbreakable, untraceable, unlimited.</p>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

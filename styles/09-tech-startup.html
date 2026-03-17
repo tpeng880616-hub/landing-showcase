@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech Startup - Landing Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #0a0a0a;
+      color: #fff;
+    }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 32px; }
+    
+    header { padding: 24px 0; display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-weight: 800; font-size: 1.4rem; }
+    .logo span { color: #6c5ce7; }
+    nav a { color: rgba(255,255,255,0.6); text-decoration: none; margin-left: 32px; font-size: 0.9rem; }
+    nav a:hover { color: #fff; }
+    
+    .hero { padding: 100px 0; display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 60px; align-items: center; }
+    .badge { display: inline-block; padding: 8px 16px; background: rgba(108,92,231,0.2); color: #a29bfe; border-radius: 20px; font-size: 0.85rem; margin-bottom: 24px; }
+    .hero h1 { font-size: clamp(2.5rem, 5vw, 4rem); font-weight: 800; line-height: 1.1; margin-bottom: 20px; }
+    .hero h1 span { background: linear-gradient(90deg, #6c5ce7, #a29bfe); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .hero p { font-size: 1.1rem; color: rgba(255,255,255,0.6); margin-bottom: 32px; }
+    .btn-group { display: flex; gap: 16px; }
+    .btn { padding: 14px 28px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.95rem; transition: transform 0.2s; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary { background: #6c5ce7; color: #fff; }
+    .btn-secondary { background: rgba(255,255,255,0.1); color: #fff; }
+    
+    .code-preview {
+      background: #1a1a2e;
+      border-radius: 12px;
+      padding: 24px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.85rem;
+    }
+    .code-line { display: flex; gap: 12px; }
+    .line-num { color: #555; min-width: 20px; }
+    .code-content { color: #a29bfe; }
+    .code-comment { color: #666; }
+    
+    .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; padding: 80px 0; }
+    .feature { padding: 24px; background: rgba(255,255,255,0.03); border-radius: 12px; }
+    .feature-icon { width: 48px; height: 48px; background: rgba(108,92,231,0.2); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: 16px; }
+    .feature h3 { font-size: 1.1rem; margin-bottom: 8px; }
+    .feature p { font-size: 0.9rem; color: rgba(255,255,255,0.5); }
+    
+    @media (max-width: 900px) { .hero { grid-template-columns: 1fr; } .features { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">Dev<span>Flow</span></div>
+      <nav><a href="#">Features</a><a href="#">Pricing</a><a href="#">Docs</a></nav>
+    </header>
+    <section class="hero">
+      <div>
+        <div class="badge">🚀 v2.0 now live</div>
+        <h1>Build faster<br><span>Ship sooner</span></h1>
+        <p>The developer platform that accelerates your workflow. Deploy in seconds, scale infinitely.</p>
+        <div class="btn-group">
+          <a href="#" class="btn btn-primary">Start Free</a>
+          <a href="#" class="btn btn-secondary">View Demo</a>
+        </div>
+      </div>
+      <div class="code-preview">
+        <div class="code-line"><span class="line-num">1</span><span class="code-comment">// Deploy in seconds</span></div>
+        <div class="code-line"><span class="line-num">2</span><span class="code-content">const deploy = await</span></div>
+        <div class="code-line"><span class="line-num">3</span><span class="code-content">&nbsp;&nbsp;devflow.deploy({</span></div>
+        <div class="code-line"><span class="line-num">4</span><span class="code-content">&nbsp;&nbsp;&nbsp;&nbsp;region: 'global',</span></div>
+        <div class="code-line"><span class="line-num">5</span><span class="code-content">&nbsp;&nbsp;&nbsp;&nbsp;scale: true</span></div>
+        <div class="code-line"><span class="line-num">6</span><span class="code-content">});</span></div>
+      </div>
+    </section>
+    <section class="features">
+      <div class="feature"><div class="feature-icon">⚡</div><h3>Lightning Fast</h3><p>Deploy in seconds, not minutes. Our edge network is global.</p></div>
+      <div class="feature"><div class="feature-icon">🔒</div><h3>Secure by Default</h3><p>Enterprise-grade security with zero configuration.</p></div>
+      <div class="feature"><div class="feature-icon">📊</div><h3>Analytics</h3><p>Real-time insights into your application's performance.</p></div>
+    </section>
+  </div>
+</body>
+</html>

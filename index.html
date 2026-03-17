@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🏠 Landing Page Showcase - 20 Different Styles</title>
+  <link rel="stylesheet" href="styles/main.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { 
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0a0a0a;
+      color: #fff;
+      min-height: 100vh;
+    }
+    .header {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    }
+    .header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+    .header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 20px;
+      padding: 40px;
+      max-width: 1600px;
+      margin: 0 auto;
+    }
+    .card {
+      background: #1a1a1a;
+      border-radius: 16px;
+      overflow: hidden;
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: pointer;
+      border: 1px solid #333;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+      border-color: #667eea;
+    }
+    .card-preview {
+      height: 200px;
+      background: #252525;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 4rem;
+    }
+    .card-info {
+      padding: 20px;
+    }
+    .card-info h3 {
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+    }
+    .card-info p {
+      color: #888;
+      font-size: 0.9rem;
+    }
+    .card-tag {
+      display: inline-block;
+      background: #667eea;
+      color: #fff;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      margin-top: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>🏠 Landing Page Showcase</h1>
+    <p>20 Different Styles • One Project</p>
+  </div>
+  
+  <div class="grid">
+    <a href="styles/01-minimalist.html" class="card" target="_blank">
+      <div class="card-preview">🕊️</div>
+      <div class="card-info">
+        <h3>01. Minimalist</h3>
+        <p>Clean, simple, whitespace-focused design</p>
+        <span class="card-tag">Minimal</span>
+      </div>
+    </a>
+    
+    <a href="styles/02-cyberpunk.html" class="card" target="_blank">
+      <div class="card-preview" style="background: linear-gradient(135deg, #0f0c29, #302b63, #24243e)">🌃</div>
+      <div class="card-info">
+        <h3>02. Cyberpunk</h3>
+        <p>Neon lights, dark theme, futuristic</p>
+        <span class="card-tag" style="background: #ff00ff">Cyber</span>
+      </div>
+    </a>
+    
+    <a href="styles/03-glassmorphism.html" class="card" target="_blank">
+      <div class="card-preview" style="background: linear-gradient(135deg, #667eea, #764ba2)">🔮</div>
+      <div class="card-info">
+        <h3>03. Glassmorphism</h3>
+        <p>Frosted glass effect, translucent layers</p>
+        <span class="card-tag" style="background: #00d9ff">Glass</span>
+      </div>
+    </a>
+    
+    <a href="styles/04-brutalist.html" class="card" target="_blank">
+      <div class="card-preview" style="background: #f5f5f5; color: #000">⚡</div>
+      <div class="card-info">
+        <h3>04. Brutalist</h3>
+        <p>Raw, bold, high contrast typography</p>
+        <span class="card-tag" style="background: #ff6b00">Bold</span>
+      </div>
+    </a>
+    
+    <a href="styles/05-gradient.html" class="card" target="_blank">
+      <div class="card-preview" style="background: linear-gradient(45deg, #ff6b6b, #feca57, #48dbfb, #ff9ff3)">🎨</div>
+      <div class="card-info">
+        <h3>05. Gradient</h3>
+        <p>Vibrant color gradients, bold statements</p>
+        <span class="card-tag" style="background: #feca57">Color</span>
+      </div>
+    </a>
+    
+    <a href="styles/06-dark-elegant.html" class="card" target="_blank">
+      <div class="card-preview" style="background: #1a1a1a">✨</div>
+      <div class="card-info">
+        <h3>06. Dark Elegant</h3>
+        <p>Sophisticated dark theme with gold accents</p>
+        <span class="card-tag" style="background: #ffd700">Luxury</span>
+      </div>
+    </a>
+    
+    <a href="styles/07-retro.html" class="card" target="_blank">
+      <div class="card-preview" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%)">📺</div>
+      <div class="card-info">
+        <h3>07. Retro/Vintage</h3>
+        <p>Nostalgic 80s/90s aesthetic</p>
+        <span class="card-tag" style="background: #f5576c">Vintage</span>
+      </div>
+    </a>
+    
+    <a href="styles/08-zen.html" class="card" target="_blank">
+      <div class="card-preview" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); color: #333">🎋</div>
+      <div class="card-info">
+        <h3>08. Zen/Minimal</h3>
+        <p>Peaceful, nature-inspired calm design</p>
+        <span class="card-tag" style="background: #20bf6b">Calm</span>
+      </div>
+    </a>
+    
+    <a href="styles/09-tech-startup.html" class="card" target="_blank">
+      <div class="card-preview" style="background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%)">🚀</div>
+      <div class="card-info">
+        <h3>09. Tech Startup</h3>
+        <p>Modern SaaS, developer tools vibe</p>
+        <span class="card-tag" style="background: #6c5ce7">Tech</span>
+      </div>
+    </a>
+    
+    <a href="styles/10-neumorphism.html" class="card" target="_blank">
+      <div class="card-preview" style="background: #e0e5ec">🌫️</div>
+      <div class="card-info">
+        <h3>10. Neumorphism</h3>
+        <p>Soft shadows, embossed elements</p>
+        <span class="card-tag" style="background: #a29bfe">Soft</span>
+      </div>
+    </a>
+    
+    <a href="styles/11-architectural.html" class="card" target="_blank">
+      <div class="card-preview" style="background: linear-gradient(135deg, #2c3e50 0%, #bdc3c7 100%)">🏛️</div>
+      <div class="card-info">
+        <h3>11. Architectural</h3>
+        <p>Clean lines, structural, professional</p>
+        <span class="card-tag" style="background: #2c3e50">Pro</span>
+      </div>
+    </a>
+    
+    <a href="styles/12-organic.html" class="card" target="_blank">
+      <div class="card-preview" style="background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%)">🌿</div>
+      <div class="card-info">
+        <h3>12. Organic/Nature</h3>
+        <p>Earthy tones, natural elements</p>
+        <span class="card-tag" style="background: #38ef7d">Eco</span>
+      </div>
+    </a>
+    
+    <a href="styles/13-split-screen.html" class="card" target="_blank">
+      <div class="card-preview" style="background: linear-gradient(90deg, #667eea 50%, #764ba2 50%)">⬜</div>
+      <div class="card-info">
+        <h3>13. Split Screen</h3>
+        <p>Two-column balanced layout</p>
+        <span class="card-tag" style="background: #667eea">Layout</span>
+      </div>
+    </a>
+    
+    <a href="styles/14-big-typography.html" class="card" target="_blank">
+      <div class="card-preview" style="background: #000; font-size: 2rem">Aa</div>
+      <div class="card-info">
+        <h3>14. Big Typography</h3>
+        <p>Bold headlines, editorial style</p>
+        <span class="card-tag" style="background: #ff4757">Type</span>
+      </div>
+    </a>
+    
+    <a href="styles/15-masonry.html" class="card" target="_blank">
+      <div class="card-preview" style="background: linear-gradient(135deg, #ee9ca7 0%, #ffdde1 100%)">🧱</div>
+      <div class="card-info">
+        <h3>15. Masonry/Grid</h3>
+        <p>Asymmetric grid, Pinterest-style</p>
+        <span class="card-tag" style="background: #ff6b81">Grid</span>
+      </div>
+    </a>
+    
+    <a href="styles/16-video-hero.html" class="card" target="_blank">
+      <div class="card-preview" style="background: #000; position: relative;">
+        <span style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:3rem">▶️</span>
+      </div>
+      <div class="card-info">
+        <h3>16. Video Hero</h3>
+        <p>Full-screen video background</p>
+        <span class="card-tag" style="background: #e74c3c">Video</span>
+      </div>
+    </a>
+    
+    <a href="styles/17-3d-perspective.html" class="card" target="_blank">
+      <div class="card-preview" style="background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); transform: perspective(500px) rotateY(15deg)">🎲</div>
+      <div class="card-info">
+        <h3>17. 3D Perspective</h3>
+        <p>Tilt effects, depth, dimension</p>
+        <span class="card-tag" style="background: #2a5298">3D</span>
+      </div>
+    </a>
+    
+    <a href="styles/18-illustration.html" class="card" target="_blank">
+      <div class="card-preview" style="background: linear-gradient(135deg, #f83600 0%, #f9d423 100%)">🎭</div>
+      <div class="card-info">
+        <h3>18. Illustrated</h3>
+        <p>Hand-drawn elements, playful</p>
+        <span class="card-tag" style="background: #f9d423">Art</span>
+      </div>
+    </a>
+    
+    <a href="styles/19-card-based.html" class="card" target="_blank">
+      <div class="card-preview" style="background: #fff; display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:20px">
+        <div style="background:#667eea;aspect-ratio:1;border-radius:8px"></div>
+        <div style="background:#764ba2;aspect-ratio:1;border-radius:8px"></div>
+        <div style="background:#f83600;aspect-ratio:1;border-radius:8px"></div>
+        <div style="background:#38ef7d;aspect-ratio:1;border-radius:8px"></div>
+        <div style="background:#ffd700;aspect-ratio:1;border-radius:8px"></div>
+        <div style="background:#ff6b6b;aspect-ratio:1;border-radius:8px"></div>
+      </div>
+      <div class="card-info">
+        <h3>19. Card Based</h3>
+        <p>Card components, modular design</p>
+        <span class="card-tag" style="background: #667eea">Modular</span>
+      </div>
+    </a>
+    
+    <a href="styles/20-animated-gradient.html" class="card" target="_blank">
+      <div class="card-preview" style="background: linear-gradient(45deg, #ff6b6b, #feca57, #48dbfb, #ff9ff3, #54a0ff); background-size: 400% 400%; animation: gradientBG 3s ease infinite;">
+        🌈
+      </div>
+      <div class="card-info">
+        <h3>20. Animated Gradient</h3>
+        <p>Moving colors, fluid animations</p>
+        <span class="card-tag" style="background: linear-gradient(45deg, #ff6b6b, #feca57)">Motion</span>
+      </div>
+    </a>
+  </div>
+  
+  <style>
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+  </style>
+</body>
+</html>

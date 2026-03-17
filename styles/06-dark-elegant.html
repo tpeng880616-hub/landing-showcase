@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dark Elegant - Landing Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Lato', sans-serif;
+      background: #0a0a0a;
+      color: #fff;
+    }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 48px; }
+    
+    header {
+      padding: 32px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+    nav a {
+      color: rgba(255,255,255,0.6);
+      text-decoration: none;
+      margin-left: 40px;
+      font-size: 0.9rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      transition: color 0.3s;
+    }
+    nav a:hover { color: #ffd700; }
+    
+    .hero {
+      padding: 120px 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      line-height: 1.2;
+      margin-bottom: 24px;
+    }
+    .hero h1 span {
+      color: #ffd700;
+    }
+    .hero p {
+      font-size: 1.1rem;
+      color: rgba(255,255,255,0.6);
+      margin-bottom: 40px;
+      line-height: 1.8;
+    }
+    .btn {
+      display: inline-block;
+      padding: 16px 40px;
+      background: transparent;
+      border: 1px solid #ffd700;
+      color: #ffd700;
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 0.85rem;
+      transition: all 0.3s;
+    }
+    .btn:hover {
+      background: #ffd700;
+      color: #000;
+    }
+    
+    .hero-visual {
+      position: relative;
+    }
+    .gold-circle {
+      width: 400px;
+      height: 400px;
+      border: 1px solid rgba(255,215,0,0.3);
+      border-radius: 50%;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+    .gold-circle::before {
+      content: '';
+      position: absolute;
+      inset: 30px;
+      border: 1px solid rgba(255,215,0,0.5);
+      border-radius: 50%;
+    }
+    .gold-circle::after {
+      content: '✦';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 4rem;
+      color: #ffd700;
+    }
+    
+    .features {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 48px;
+      padding: 80px 0;
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+    .feature h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem;
+      margin-bottom: 12px;
+      color: #ffd700;
+    }
+    .feature p {
+      color: rgba(255,255,255,0.5);
+      font-size: 0.95rem;
+      line-height: 1.7;
+    }
+    
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; }
+      .features { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">LUXE</div>
+      <nav>
+        <a href="#">Collection</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+      </nav>
+    </header>
+    
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Timeless<br><span>Elegance</span></h1>
+        <p>Experience the pinnacle of luxury. Where sophistication meets innovation in perfect harmony.</p>
+        <a href="#" class="btn">Discover More</a>
+      </div>
+      <div class="hero-visual">
+        <div class="gold-circle"></div>
+      </div>
+    </section>
+    
+    <section class="features">
+      <div class="feature">
+        <h3>Artistry</h3>
+        <p>Crafted with precision and care, every detail reflects our commitment to excellence.</p>
+      </div>
+      <div class="feature">
+        <h3>Exclusivity</h3>
+        <p>Limited editions and bespoke solutions for those who demand the extraordinary.</p>
+      </div>
+      <div class="feature">
+        <h3>Heritage</h3>
+        <p>Built on decades of tradition while embracing modern innovation.</p>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Architectural - Landing Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Manrope', sans-serif; background: #f8f9fa; color: #1a1a1a; }
+    .container { max-width: 1400px; margin: 0 auto; }
+    
+    header { padding: 32px 48px; display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-size: 1.2rem; font-weight: 600; letter-spacing: -0.5px; }
+    nav a { color: #666; text-decoration: none; margin-left: 40px; font-size: 0.9rem; }
+    
+    .hero { padding: 80px 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    .hero h1 { font-size: clamp(2.5rem, 5vw, 4rem); font-weight: 300; line-height: 1.15; margin-bottom: 24px; }
+    .hero p { font-size: 1.1rem; color: #666; margin-bottom: 32px; max-width: 400px; }
+    .btn { display: inline-block; padding: 16px 32px; background: #1a1a1a; color: #fff; text-decoration: none; font-weight: 500; transition: opacity 0.2s; }
+    .btn:hover { opacity: 0.8; }
+    
+    .hero-img { background: linear-gradient(135deg, #2c3e50 0%, #bdc3c7 100%); height: 500px; display: flex; align-items: center; justify-content: center; }
+    .hero-img::after { content: 'ARCHITECTURE'; font-size: 2rem; letter-spacing: 8px; color: rgba(255,255,255,0.3); }
+    
+    .projects { padding: 80px 48px; }
+    .projects h2 { font-size: 2rem; font-weight: 300; margin-bottom: 48px; }
+    .project-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .project { aspect-ratio: 4/5; background: #ddd; display: flex; align-items: flex-end; padding: 24px; }
+    .project:nth-child(1) { background: #2c3e50; }
+    .project:nth-child(2) { background: #34495e; }
+    .project:nth-child(3) { background: #7f8c8d; }
+    .project h3 { color: #fff; font-weight: 400; }
+    
+    .features { padding: 80px 48px; background: #1a1a1a; color: #fff; display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px; }
+    .feature h3 { font-size: 3rem; font-weight: 300; margin-bottom: 8px; }
+    .feature p { font-size: 0.9rem; opacity: 0.6; }
+    
+    @media (max-width: 900px) { .hero { grid-template-columns: 1fr; } .project-grid { grid-template-columns: 1fr; } .features { grid-template-columns: 1fr 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header><div class="logo">STUDIO</div><nav><a href="#">Work</a><a href="#">About</a><a href="#">Contact</a></nav></header>
+    <section class="hero">
+      <div>
+        <h1>Form follows<br>function</h1>
+        <p>We design spaces that inspire. Architecture that speaks to the soul.</p>
+        <a href="#" class="btn">View Projects</a>
+      </div>
+      <div class="hero-img"></div>
+    </section>
+    <section class="projects">
+      <h2>Selected Works</h2>
+      <div class="project-grid">
+        <div class="project"><h3>Museum of Light</h3></div>
+        <div class="project"><h3>Urban Center</h3></div>
+        <div class="project"><h3>Private Residence</h3></div>
+      </div>
+    </section>
+    <section class="features">
+      <div class="feature"><h3>25</h3><p>Years Experience</p></div>
+      <div class="feature"><h3>120</h3><p>Projects Completed</p></div>
+      <div class="feature"><h3>15</h3><p>Awards Won</p></div>
+      <div class="feature"><h3>8</h3><p>Countries</p></div>
+    </section>
+  </div>
+</body>
+</html>
